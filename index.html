@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Conecta APS Rosa — Conectando mulheres jovens ao cuidado</title>
+  <meta name="description" content="Plataforma educacional digital sobre detecção precoce do câncer de mama para mulheres jovens usuárias da Atenção Primária à Saúde (APS) do SUS." />
+
+  <!-- Google Fonts: Fraunces (Expressive Display) + Plus Jakarta Sans (Clean Scientific Body) + Material Symbols Rounded -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,SOFT,wght@0,9..144,50..100,500..700;1,9..144,50..100,500..700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,0..1,0" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Discreet Modern Side Botanical Rose Vines -->
+  <div class="side-vine side-vine--left" id="side-vine-left" aria-hidden="true"></div>
+  <div class="side-vine side-vine--right" id="side-vine-right" aria-hidden="true"></div>
+
+  <!-- Confetti & Glitter Canvas for Quiz Celebrations -->
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <!-- M3 Adaptive Top App Bar -->
+  <header class="top-app-bar" id="top-app-bar">
+    <div class="scroll-progress-bar" id="scroll-progress-bar" aria-hidden="true"></div>
+    <div class="container top-app-bar__inner">
+      <a href="#inicio" class="brand-link" aria-label="Conecta APS Rosa — Início">
+        <span class="brand-mark" id="brand-logo-slot"></span>
+        <span class="brand-text">
+          <span class="brand-name">Conecta APS Rosa</span>
+          <span class="brand-tagline">Conectando mulheres jovens ao cuidado</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#inicio" class="is-active">Início</a>
+        <a href="#aprenda">Aprenda</a>
+        <a href="#jornada-sus">Minha jornada no SUS</a>
+        <a href="#direitos">Direitos</a>
+        <a href="#fertilidade">Fertilidade</a>
+        <a href="#quiz">Quiz</a>
+        <a href="#materiais">Materiais</a>
+        <a href="#sobre">Sobre o projeto</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <button type="button" class="md-icon-btn" id="theme-toggle-btn" aria-label="Alternar tema claro ou escuro" title="Alternar tema claro/escuro">
+          <span class="material-symbols-rounded" id="theme-icon" aria-hidden="true">dark_mode</span>
+        </button>
+        <button type="button" class="md-icon-btn mobile-menu-btn" id="mobile-menu-open" aria-label="Abrir menu de navegação" aria-expanded="false" aria-controls="mobile-nav-drawer">
+          <span class="material-symbols-rounded" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile M3 Navigation Drawer -->
+  <div class="nav-drawer-backdrop" id="nav-drawer-backdrop" aria-hidden="true"></div>
+  <aside class="nav-drawer" id="mobile-nav-drawer" aria-label="Menu móvel" aria-hidden="true">
+    <div class="nav-drawer__header">
+      <span class="brand-name">Conecta APS Rosa</span>
+      <button type="button" class="md-icon-btn" id="mobile-menu-close" aria-label="Fechar menu">
+        <span class="material-symbols-rounded" aria-hidden="true">close</span>
+      </button>
+    </div>
+    <ul class="nav-drawer__list">
+      <li><a href="#inicio" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">home</span>Início</a></li>
+      <li><a href="#aprenda" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">menu_book</span>Aprenda (13 Módulos)</a></li>
+      <li><a href="#sinais" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">visibility</span>Sinais de alerta</a></li>
+      <li><a href="#jornada-sus" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">alt_route</span>Minha jornada no SUS</a></li>
+      <li><a href="#direitos" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">balance</span>Direitos</a></li>
+      <li><a href="#fertilidade" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">spa</span>Fertilidade</a></li>
+      <li><a href="#quiz" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">quiz</span>Quiz educativo</a></li>
+      <li><a href="#materiais" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">library_books</span>Materiais</a></li>
+      <li><a href="#sobre" class="nav-drawer__link"><span class="material-symbols-rounded" aria-hidden="true">science</span>Sobre o projeto</a></li>
+    </ul>
+  </aside>
+
+  <main id="conteudo-principal">
+    <!-- ================================================================
+         HERO SECTION (M3 Expressive Moment #1)
+         ================================================================ -->
+    <section class="hero" id="inicio" aria-labelledby="hero-heading">
+      <div class="petal-layer" id="petal-layer" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="reveal">
+          <div class="hero__badge">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">local_florist</span>
+            <span>Conectando mulheres jovens ao cuidado • APS / SUS</span>
+          </div>
+
+          <h1 class="md-display hero__title" id="hero-heading">
+            Sua saúde importa em <em>todas as idades</em>.
+          </h1>
+
+          <p class="hero__subtitle">
+            Conheça seu corpo, reconheça os sinais de alerta e descubra como a sua UBS pode ajudar. Informação científica, linguagem acolhedora e navegação livre, sem cadastro.
+          </p>
+
+          <div class="hero__actions">
+            <button type="button" class="md-btn md-btn-filled" id="btn-quando-ubs">
+              <span class="material-symbols-rounded" aria-hidden="true">medical_services</span>
+              Quando procurar a UBS?
+            </button>
+            <a href="#aprenda" class="md-btn md-btn-tonal">
+              <span class="material-symbols-rounded" aria-hidden="true">auto_stories</span>
+              Explorar os 13 módulos
+            </a>
+          </div>
+
+          <div class="hero__meta">
+            <div class="hero__meta-item">
+              <span class="material-symbols-rounded" aria-hidden="true">verified_user</span>
+              <span>Navegação sem cadastro</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="material-symbols-rounded" aria-hidden="true">diversity_1</span>
+              <span>Mulheres jovens (18 a 39 anos)</span>
+            </div>
+            <div class="hero__meta-item">
+              <span class="material-symbols-rounded" aria-hidden="true">lock</span>
+              <span>Privacidade e LGPD</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__visual-frame" id="hero-svg-slot"></div>
+          <div class="hero__floating-pill hero__floating-pill--top">
+            <span class="material-symbols-rounded" aria-hidden="true">favorite</span>
+            <span>Acolhimento na UBS</span>
+          </div>
+          <div class="hero__floating-pill">
+            <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);">spa</span>
+            <span>13 módulos educativos + Quiz</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         DESTAQUES ESPECIAIS (Section 8: Seus direitos importam & Preservando sonhos)
+         ================================================================ -->
+    <section class="section" aria-label="Módulos especiais em destaque">
+      <div class="container">
+        <div class="highlights-grid">
+          <article class="highlight-card highlight-card--rights reveal">
+            <div>
+              <span class="md-label-large" style="opacity:0.85;">Módulo especial • 11</span>
+              <h2 class="md-headline" style="margin-top:6px;">Seus direitos importam</h2>
+              <p>Conheça seus direitos e saiba onde buscar apoio durante a investigação, o tratamento e a recuperação no SUS.</p>
+              <a href="#direitos" class="md-btn md-btn-filled">
+                Ver seus direitos
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+            <div class="highlight-card__art" id="highlight-rights-svg"></div>
+          </article>
+
+          <article class="highlight-card highlight-card--fertility reveal">
+            <div>
+              <span class="md-label-large" style="opacity:0.85;">Módulo especial • 13</span>
+              <h2 class="md-headline" style="margin-top:6px;">Preservando sonhos</h2>
+              <p>Conheça as possibilidades de preservação da fertilidade e converse com a equipe antes do início do tratamento.</p>
+              <a href="#fertilidade" class="md-btn md-btn-filled">
+                Explorar fertilidade
+                <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+            <div class="highlight-card__art" id="highlight-fertility-svg"></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="rose-divider" data-rose-divider aria-hidden="true"></div>
+
+    <!-- ================================================================
+         APRENDA — OS 13 MÓDULOS EDUCATIVOS (Section 3)
+         ================================================================ -->
+    <section class="section section--tonal" id="aprenda" aria-labelledby="aprenda-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">local_florist</span>
+            Explore sua saúde
+          </span>
+          <h2 class="md-headline" id="aprenda-heading">13 módulos educativos para mulheres jovens</h2>
+          <p class="md-body-large">
+            Conteúdos científicos em linguagem simples e inclusiva. Deslize o carrossel ou filtre por tema para explorar cada módulo com suas ilustrações educativas.
+          </p>
+        </div>
+
+        <div class="modules-toolbar">
+          <!-- M3 Filter Chips -->
+          <div class="chip-group" role="group" aria-label="Filtrar módulos educativos" id="module-filters">
+            <button type="button" class="md-chip" data-filter="todos" aria-pressed="true">
+              <span class="material-symbols-rounded md-chip__check" aria-hidden="true">check</span>
+              Todos (13)
+            </button>
+            <button type="button" class="md-chip" data-filter="corpo" aria-pressed="false">
+              <span class="material-symbols-rounded md-chip__check" aria-hidden="true">check</span>
+              Corpo &amp; Prevenção
+            </button>
+            <button type="button" class="md-chip" data-filter="sus" aria-pressed="false">
+              <span class="material-symbols-rounded md-chip__check" aria-hidden="true">check</span>
+              UBS, Exames &amp; SUS
+            </button>
+            <button type="button" class="md-chip" data-filter="cuidado" aria-pressed="false">
+              <span class="material-symbols-rounded md-chip__check" aria-hidden="true">check</span>
+              Cuidado, Direitos &amp; Fertilidade
+            </button>
+          </div>
+
+          <div class="carousel-controls" aria-label="Controles do carrossel de módulos">
+            <button type="button" class="carousel-nav-btn" id="carousel-autoplay-btn" aria-label="Pausar avanço automático" title="Pausar/Retomar avanço automático">
+              <span class="material-symbols-rounded" id="carousel-autoplay-icon" aria-hidden="true">pause</span>
+            </button>
+            <button type="button" class="carousel-nav-btn" id="carousel-prev" aria-label="Módulo anterior">
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_back</span>
+            </button>
+            <span class="carousel-counter" id="carousel-counter" aria-live="polite">01 / 13</span>
+            <button type="button" class="carousel-nav-btn" id="carousel-next" aria-label="Próximo módulo">
+              <span class="material-symbols-rounded" aria-hidden="true">arrow_forward</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="modules-carousel-viewport" id="modules-carousel-viewport">
+          <div class="modules-carousel-track" id="modules-carousel-track" role="region" aria-roledescription="carrossel" aria-label="Módulos educativos do Conecta APS Rosa" tabindex="0"></div>
+          <div class="carousel-autoplay-track" aria-hidden="true">
+            <div class="carousel-autoplay-fill" id="carousel-autoplay-fill"></div>
+          </div>
+          <div class="carousel-dots" id="carousel-dots" aria-label="Indicadores de posição do carrossel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         MINHA JORNADA NO SUS (Section 10 — Interactive Clickable Flowchart)
+         ================================================================ -->
+    <section class="section" id="jornada-sus" aria-labelledby="jornada-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">alt_route</span>
+            Módulo 08 • Fluxograma clicável
+          </span>
+          <h2 class="md-headline" id="jornada-heading">Minha jornada no SUS</h2>
+          <p class="md-body-large">
+            Clique em cada etapa do percurso para entender como funciona o cuidado desde o acolhimento na UBS até o acompanhamento contínuo pela Atenção Primária.
+          </p>
+        </div>
+
+        <div class="journey-wrapper">
+          <div class="journey-steps" id="journey-steps" role="list"></div>
+
+          <div class="journey-detail-panel reveal" id="journey-detail-panel" aria-live="polite">
+            <div class="journey-detail-inner" id="journey-detail-inner">
+              <div>
+                <div class="journey-detail__art" id="journey-detail-svg"></div>
+                <span class="md-label-large" id="journey-detail-step-label" style="color:var(--md-sys-color-primary);"></span>
+                <h3 class="md-headline" id="journey-detail-title" style="margin:6px 0 12px;font-size:1.6rem;"></h3>
+                <p class="md-body-large" id="journey-detail-desc" style="margin:0 0 16px;"></p>
+              </div>
+              <div class="callout-box" style="margin-top:0;">
+                <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);flex-shrink:0;">info</span>
+                <span id="journey-detail-note"></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="rose-divider" data-rose-divider aria-hidden="true"></div>
+
+    <!-- ================================================================
+         MITOS E VERDADES (Módulo 12 — Interactive Reveal Cards)
+         ================================================================ -->
+    <section class="section section--tonal" id="mitos" aria-labelledby="mitos-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">fact_check</span>
+            Módulo 12 • Ciência acessível
+          </span>
+          <h2 class="md-headline" id="mitos-heading">Mitos e verdades</h2>
+          <p class="md-body-large">
+            Toque em cada afirmação para revelar a resposta comentada baseada em evidências científicas.
+          </p>
+        </div>
+
+        <div class="myths-grid" id="myths-grid"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         MÓDULO ESPECIAL 11 — DIREITOS DA MULHER COM CÂNCER
+         ================================================================ -->
+    <section class="section" id="direitos" aria-labelledby="direitos-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">balance</span>
+            Módulo especial 11 • Seus direitos importam
+          </span>
+          <h2 class="md-headline" id="direitos-heading">Direitos da mulher com câncer</h2>
+          <p class="md-body-large">
+            Busque por assunto ou toque em um card para consultar o que é o direito, quem pode solicitar, documentos, passo a passo, canal oficial e base legal.
+          </p>
+        </div>
+
+        <label class="search-field" aria-label="Buscar direito por assunto">
+          <span class="material-symbols-rounded" aria-hidden="true">search</span>
+          <input type="search" id="rights-search" placeholder="Buscar por assunto (ex: 30 dias, 60 dias, FGTS, TFD...)" />
+        </label>
+
+        <div class="rights-grid" id="rights-grid"></div>
+
+        <p class="md-body-medium" style="margin-top:20px;">
+          <strong>Nota informativa:</strong> as informações têm caráter educativo e não prometem concessão automática de benefícios. Consulte o serviço social da UBS, INSS, Receita Federal ou Defensoria Pública conforme elegibilidade e normas locais.
+        </p>
+      </div>
+    </section>
+
+    <div class="rose-divider" data-rose-divider aria-hidden="true"></div>
+
+    <!-- ================================================================
+         SINAIS DE ALERTA + CHECKLIST EDUCATIVO (Módulos 02 & 04 — Imprimível)
+         ================================================================ -->
+    <section class="section section--tonal" id="sinais" aria-labelledby="sinais-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">visibility</span>
+            Conheça seu corpo &amp; Sinais de alerta
+          </span>
+          <h2 class="md-headline" id="sinais-heading">Percepção das mudanças habituais</h2>
+          <p class="md-body-large">
+            Conhecer o aspecto habitual das suas mamas ajuda a perceber alterações cedo — sem substituir a avaliação clínica profissional na UBS.
+          </p>
+        </div>
+
+        <div class="signs-layout">
+          <div class="signs-grid-col">
+            <div class="signs-grid" id="signs-grid"></div>
+          </div>
+
+          <!-- Non-diagnostic Educational Checklist (Included in Print) -->
+          <aside class="checklist-panel reveal" id="signs-checklist-panel" aria-labelledby="checklist-sinais-title">
+            <div>
+              <h3 class="md-title-large" id="checklist-sinais-title">Checklist educativo de percepção</h3>
+              <p class="md-body-medium" style="margin:8px 0 14px;">
+                Marque apenas para organizar o que levar na sua conversa com a equipe da UBS. Nenhum dado é enviado para servidores.
+              </p>
+
+              <div id="signs-checklist">
+                <label class="checklist-item">
+                  <input type="checkbox" class="sign-check" />
+                  <span>Percebi um nódulo ou caroço novo na mama ou na axila</span>
+                </label>
+                <label class="checklist-item">
+                  <input type="checkbox" class="sign-check" />
+                  <span>Notei retração, afundamento ou mudança no contorno da pele</span>
+                </label>
+                <label class="checklist-item">
+                  <input type="checkbox" class="sign-check" />
+                  <span>Observei vermelhidão persistente ou aspecto de “casca de laranja”</span>
+                </label>
+                <label class="checklist-item">
+                  <input type="checkbox" class="sign-check" />
+                  <span>Houve secreção espontânea pelo mamilo (especialmente unilateral ou com sangue)</span>
+                </label>
+                <label class="checklist-item">
+                  <input type="checkbox" class="sign-check" />
+                  <span>Percebi alteração recente no formato ou posição do mamilo</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <div class="callout-box" role="status" id="signs-guidance-box">
+                <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);flex-shrink:0;">health_and_safety</span>
+                <span>
+                  <strong>Importante:</strong> este checklist não calcula risco individual e não emite diagnóstico. Mesmo sem marcar itens, qualquer dúvida ou mudança persistente merece avaliação clínica na UBS, independentemente da idade.
+                </span>
+              </div>
+
+              <div style="margin-top:16px;" class="no-print">
+                <button type="button" class="md-btn md-btn-filled" id="btn-sinais-ubs" style="width:100%;">
+                  <span class="material-symbols-rounded" aria-hidden="true">location_on</span>
+                  Como buscar atendimento na UBS
+                </button>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         MÓDULO ESPECIAL 13 — FERTILIDADE & CHECKLIST DE PERGUNTAS (Imprimível)
+         ================================================================ -->
+    <section class="section" id="fertilidade" aria-labelledby="fertilidade-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">spa</span>
+            Módulo especial 13 • Preservando sonhos
+          </span>
+          <h2 class="md-headline" id="fertilidade-heading">Fertilidade e preservação reprodutiva</h2>
+          <p class="md-body-large">
+            Informação acolhedora e responsável sobre planejamento reprodutivo, opções de preservação e acolhimento na APS — sem prometer resultados ou maternidade.
+          </p>
+        </div>
+
+        <div class="fertility-layout">
+          <div class="accordion-list" id="fertility-accordion"></div>
+
+          <!-- Interactive Consultation Questions Checklist (Print-focused) -->
+          <aside class="checklist-panel reveal" id="consultation-checklist-panel" aria-labelledby="checklist-consulta-title">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+              <h3 class="md-title-large" id="checklist-consulta-title">Perguntas para levar à consulta</h3>
+              <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);">checklist</span>
+            </div>
+            <p class="md-body-medium" style="margin:8px 0 14px;">
+              Marque as perguntas que deseja fazer à equipe e imprima junto com seu checklist de percepção — <strong>nenhum dado é enviado ao servidor</strong>.
+            </p>
+
+            <div id="consultation-checklist"></div>
+
+            <div style="margin-top:14px;display:flex;gap:8px;" class="no-print">
+              <input type="text" id="custom-question-input" placeholder="Adicionar sua própria pergunta..." aria-label="Adicionar sua própria pergunta" style="flex:1;min-width:0;min-height:48px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--md-sys-color-outline-variant);background:var(--md-sys-color-surface);color:var(--md-sys-color-on-surface);" />
+              <button type="button" class="md-btn md-btn-tonal" id="btn-add-question" aria-label="Adicionar pergunta">
+                <span class="material-symbols-rounded" aria-hidden="true">add</span>
+              </button>
+            </div>
+
+            <div style="margin-top:16px;" class="no-print">
+              <button type="button" class="md-btn md-btn-filled" id="btn-print-checklist" style="width:100%;">
+                <span class="material-symbols-rounded" aria-hidden="true">print</span>
+                Imprimir checklists para a consulta
+              </button>
+            </div>
+
+            <div class="callout-box">
+              <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);flex-shrink:0;">schedule</span>
+              <span>
+                <strong>Aviso:</strong> discuta a preservação da fertilidade o quanto antes com a equipe, sem atrasar indevidamente o tratamento oncológico. Não há garantia de gravidez, acesso a técnicas ou sucesso.
+              </span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <div class="rose-divider" data-rose-divider aria-hidden="true"></div>
+
+    <!-- ================================================================
+         QUIZ EDUCATIVO INTERATIVO (Section 4)
+         ================================================================ -->
+    <section class="section section--tonal" id="quiz" aria-labelledby="quiz-heading">
+      <div class="container">
+        <div class="section__header reveal" style="margin-inline:auto;text-align:center;align-items:center;">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">quiz</span>
+            Teste seu conhecimento
+          </span>
+          <h2 class="md-headline" id="quiz-heading">Quiz educativo interativo</h2>
+          <p class="md-body-large">
+            Responda às perguntas de múltipla escolha com feedback imediato e reforce o que você aprendeu sobre detecção precoce e direitos no SUS.
+          </p>
+        </div>
+
+        <div class="quiz-container reveal" id="quiz-box" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BIBLIOTECA DE MATERIAIS & LINKS OFICIAIS (Section 4)
+         ================================================================ -->
+    <section class="section" id="materiais" aria-labelledby="materiais-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">library_books</span>
+            Biblioteca &amp; Fontes oficiais
+          </span>
+          <h2 class="md-headline" id="materiais-heading">Materiais e referências confiáveis</h2>
+          <p class="md-body-large">
+            Acesse documentos oficiais, legislação vigente e recursos educativos selecionados para consulta rápida.
+          </p>
+        </div>
+
+        <div class="resources-grid">
+          <article class="resource-card reveal">
+            <div>
+              <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);font-size:28px;">public</span>
+              <h3 class="md-title-medium" style="margin:10px 0 6px;">INCA — Câncer de Mama</h3>
+              <p class="md-body-medium">Diretrizes oficiais de detecção precoce, cartilhas educativas e dados epidemiológicos do Instituto Nacional de Câncer.</p>
+            </div>
+            <a href="https://www.gov.br/inca/pt-br/assuntos/cancer/tipos/mama" target="_blank" rel="noopener noreferrer" class="md-btn md-btn-tonal">
+              Acessar INCA
+              <span class="material-symbols-rounded" aria-hidden="true">open_in_new</span>
+            </a>
+          </article>
+
+          <article class="resource-card reveal">
+            <div>
+              <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);font-size:28px;">local_hospital</span>
+              <h3 class="md-title-medium" style="margin:10px 0 6px;">Ministério da Saúde — APS</h3>
+              <p class="md-body-medium">Orientações sobre a Atenção Primária à Saúde, acolhimento nas UBS e linhas de cuidado à saúde da mulher no SUS.</p>
+            </div>
+            <a href="https://www.gov.br/saude/pt-br" target="_blank" rel="noopener noreferrer" class="md-btn md-btn-tonal">
+              Acessar Ministério
+              <span class="material-symbols-rounded" aria-hidden="true">open_in_new</span>
+            </a>
+          </article>
+
+          <article class="resource-card reveal">
+            <div>
+              <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);font-size:28px;">gavel</span>
+              <h3 class="md-title-medium" style="margin:10px 0 6px;">Lei nº 12.732/2012 (Planalto)</h3>
+              <p class="md-body-medium">Legislação federal sobre prazos para diagnóstico em tempo oportuno (30 dias) e início do primeiro tratamento no SUS (60 dias).</p>
+            </div>
+            <a href="https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2012/lei/l12732.htm" target="_blank" rel="noopener noreferrer" class="md-btn md-btn-tonal">
+              Consultar legislação
+              <span class="material-symbols-rounded" aria-hidden="true">open_in_new</span>
+            </a>
+          </article>
+
+          <article class="resource-card reveal">
+            <div>
+              <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);font-size:28px;">print</span>
+              <h3 class="md-title-medium" style="margin:10px 0 6px;">Prepare-se para a Consulta</h3>
+              <p class="md-body-medium">Imprima seu checklist pessoal de sinais, dúvidas e perguntas sobre fertilidade para levar à sua consulta na UBS.</p>
+            </div>
+            <button type="button" class="md-btn md-btn-tonal" id="btn-library-print">
+              Imprimir checklist
+              <span class="material-symbols-rounded" aria-hidden="true">print</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         SOBRE O PROJETO (Sections 1, 5, 6, 7)
+         ================================================================ -->
+    <section class="section section--tonal-mid" id="sobre" aria-labelledby="sobre-heading">
+      <div class="container">
+        <div class="section__header reveal">
+          <span class="section__eyebrow">
+            <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;">science</span>
+            Produto técnico-tecnológico de mestrado
+          </span>
+          <h2 class="md-headline" id="sobre-heading">Sobre o Conecta APS Rosa</h2>
+          <p class="md-body-large">
+            Iniciativa acadêmica independente dedicada a fortalecer o conhecimento, a autonomia e o acesso oportuno à UBS para mulheres jovens (18 a 39 anos) na Atenção Primária à Saúde do SUS.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-pillar reveal">
+            <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);font-size:30px;">shield_lock</span>
+            <h3 class="md-title-large" style="margin:10px 0 8px;">Privacidade &amp; Ética</h3>
+            <p class="md-body-medium">
+              Acesso livre sem cadastro. Não coleta nomes, CPF, dados clínicos ou histórico familiar em servidor, nem usa IA para diagnósticos individuais.
+            </p>
+          </article>
+
+          <article class="about-pillar reveal">
+            <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);font-size:30px;">accessibility_new</span>
+            <h3 class="md-title-large" style="margin:10px 0 8px;">Acessibilidade &amp; M3</h3>
+            <p class="md-body-medium">
+              Desenvolvido com foco em celular, alto contraste, navegação por teclado, texto alternativo em ilustrações vetoriais e respeito à redução de movimento.
+            </p>
+          </article>
+
+          <article class="about-pillar reveal">
+            <span class="material-symbols-rounded" aria-hidden="true" style="color:var(--md-sys-color-primary);font-size:30px;">fact_check</span>
+            <h3 class="md-title-large" style="margin:10px 0 8px;">Validação Científica</h3>
+            <p class="md-body-medium">
+              Conteúdos elaborados com base em diretrizes oficiais de saúde pública, com painel administrativo previsto para autonomia editorial contínua.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <span class="brand-name" style="font-size:1.3rem;">Conecta APS Rosa</span>
+          <p style="margin:10px 0 0;max-width:42ch;">
+            Conectando mulheres jovens ao cuidado. Produto técnico-tecnológico de mestrado em saúde coletiva / Atenção Primária à Saúde (SUS).
+          </p>
+        </div>
+        <div>
+          <strong style="color:var(--md-sys-color-on-surface);">Navegação rápida</strong>
+          <ul class="footer-links">
+            <li><a href="#aprenda">13 Módulos educativos</a></li>
+            <li><a href="#jornada-sus">Minha jornada no SUS</a></li>
+            <li><a href="#direitos">Direitos da mulher com câncer</a></li>
+            <li><a href="#fertilidade">Fertilidade e preservação</a></li>
+          </ul>
+        </div>
+        <div>
+          <strong style="color:var(--md-sys-color-on-surface);">Compromisso educativo</strong>
+          <p style="margin:10px 0 0;">
+            Conteúdo de caráter exclusivamente educativo. Não substitui consulta médica ou de enfermagem. Em caso de dúvida ou alteração mamária, procure a sua UBS.
+          </p>
+        </div>
+      </div>
+      <div style="border-top:1px solid var(--md-sys-color-outline-variant);padding-top:18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:0.84rem;">
+        <span>Conecta APS Rosa • Versão demonstrativa para apresentação do projeto</span>
+        <span>Última atualização do protótipo: 2026</span>
+      </div>
+      <div class="footer-edu-notice" role="note" aria-label="Aviso de caráter educativo">
+        <span class="material-symbols-rounded" aria-hidden="true" style="font-size:18px;color:var(--md-sys-color-primary);flex-shrink:0;">info</span>
+        <span>Plataforma educativa do projeto Conecta APS Rosa: este conteúdo fortalece o conhecimento e a autonomia, mas não substitui avaliação profissional nem realiza diagnósticos.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- M3 Interactive Detail Dialog (Reusable for Modules, Rights & "Quando procurar a UBS?") -->
+  <div class="m3-dialog-backdrop" id="m3-dialog-backdrop" role="dialog" aria-modal="true" aria-labelledby="dialog-title" aria-hidden="true">
+    <div class="m3-dialog">
+      <div class="m3-dialog__header">
+        <div>
+          <span class="md-label-large" id="dialog-eyebrow" style="color:var(--md-sys-color-primary);"></span>
+          <h2 class="md-headline" id="dialog-title" style="font-size:1.55rem;margin-top:4px;"></h2>
+        </div>
+        <button type="button" class="md-icon-btn" id="dialog-close-btn" aria-label="Fechar janela">
+          <span class="material-symbols-rounded" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div id="dialog-body"></div>
+      <div style="display:flex;justify-content:flex-end;margin-top:20px;">
+        <button type="button" class="md-btn md-btn-filled" id="dialog-ok-btn">Entendi</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- M3 Mobile Bottom Navigation Bar (Phones <= 768px) -->
+  <nav class="mobile-bottom-nav" aria-label="Navegação rápida móvel">
+    <a href="#inicio" class="mobile-bottom-nav__item is-active" data-bottom-nav="inicio">
+      <span class="mobile-bottom-nav__pill"><span class="material-symbols-rounded" aria-hidden="true">home</span></span>
+      <span>Início</span>
+    </a>
+    <a href="#aprenda" class="mobile-bottom-nav__item" data-bottom-nav="aprenda">
+      <span class="mobile-bottom-nav__pill"><span class="material-symbols-rounded" aria-hidden="true">menu_book</span></span>
+      <span>Módulos</span>
+    </a>
+    <a href="#jornada-sus" class="mobile-bottom-nav__item" data-bottom-nav="jornada-sus">
+      <span class="mobile-bottom-nav__pill"><span class="material-symbols-rounded" aria-hidden="true">alt_route</span></span>
+      <span>SUS</span>
+    </a>
+    <a href="#quiz" class="mobile-bottom-nav__item" data-bottom-nav="quiz">
+      <span class="mobile-bottom-nav__pill"><span class="material-symbols-rounded" aria-hidden="true">quiz</span></span>
+      <span>Quiz</span>
+    </a>
+    <button type="button" class="mobile-bottom-nav__item" id="mobile-bottom-menu-btn" aria-label="Abrir menu completo">
+      <span class="mobile-bottom-nav__pill"><span class="material-symbols-rounded" aria-hidden="true">menu</span></span>
+      <span>Menu</span>
+    </button>
+  </nav>
+
+  <!-- M3 Snackbar -->
+  <div class="m3-snackbar" id="m3-snackbar" role="status" aria-live="polite">
+    <span class="material-symbols-rounded" aria-hidden="true">check_circle</span>
+    <span id="snackbar-text"></span>
+  </div>
+
+  <script src="illustrations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
